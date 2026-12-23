@@ -1,0 +1,6 @@
+# Addresses from the previous site
+/home     /          301
+/project  /#work     301
+/about    /#about    301
+/contact  /#contact  301
+/gallery  /#about    302

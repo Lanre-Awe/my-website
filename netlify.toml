@@ -6,29 +6,3 @@
   NODE_VERSION = "22"
   # Plain static export: serve out/ as is.
   NETLIFY_NEXT_PLUGIN_SKIP = "true"
-
-# Addresses from the previous site
-[[redirects]]
-  from = "/home"
-  to = "/"
-  status = 301
-
-[[redirects]]
-  from = "/project"
-  to = "/#work"
-  status = 301
-
-[[redirects]]
-  from = "/about"
-  to = "/#about"
-  status = 301
-
-[[redirects]]
-  from = "/contact"
-  to = "/#contact"
-  status = 301
-
-[[redirects]]
-  from = "/gallery"
-  to = "/#about"
-  status = 302
